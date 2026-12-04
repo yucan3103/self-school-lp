@@ -394,11 +394,19 @@ h1, h2, h3, p { margin: 0; }
   font-size: clamp(1.4rem, 6vw, 1.9rem);
   letter-spacing: 0.1em;
   line-height: 1.4;
-  margin-bottom: 1.4rem;
+  margin-bottom: 0.9rem;
   background: linear-gradient(100deg, var(--accent-pink), var(--accent-lavender));
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+/* 「前倒し開講」のお知らせ一文 */
+.hero__notice {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  color: var(--color-heading);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
 }
 
 /* お申込み期間 */
