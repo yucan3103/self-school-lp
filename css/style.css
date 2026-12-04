@@ -601,8 +601,18 @@ h1, h2, h3, p { margin: 0; }
   font-size: 1.08rem;
   color: var(--color-heading);
   line-height: 1.8;
+  margin-bottom: 1rem;
+}
+/* 「今期は土曜なし」の打ち消し表記 */
+.program-notes__strike {
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--color-text-soft);
+  line-height: 1.7;
   margin-bottom: 1.3rem;
 }
+.program-notes__strike s,
+s { color: rgba(120, 120, 150, 0.6); }
 .program-notes ul {
   display: inline-grid;
   gap: 0.7rem;
