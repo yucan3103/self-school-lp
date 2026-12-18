@@ -408,6 +408,28 @@ h1, h2, h3, p { margin: 0; }
   line-height: 1.7;
   margin-bottom: 1.5rem;
 }
+/* 募集準備中のご案内（ヒーロー） */
+.hero__comingsoon {
+  font-family: var(--font-heading);
+  font-size: 0.98rem;
+  color: var(--color-heading);
+  line-height: 1.9;
+  margin-top: 0.4rem;
+}
+
+/* 募集準備中のご案内（申込ボタンの代替・共通） */
+.coming-soon {
+  display: inline-block;
+  font-family: var(--font-heading);
+  color: var(--color-heading);
+  font-size: 1rem;
+  line-height: 1.9;
+  background: linear-gradient(120deg, rgba(248,219,230,0.4), rgba(229,220,246,0.4) 60%, rgba(216,239,227,0.4));
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+  padding: 1.2em 2em;
+}
+.coming-soon strong { color: var(--accent-pink); font-weight: 700; }
 
 /* お申込み期間 */
 .hero__period {
